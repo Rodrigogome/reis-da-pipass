@@ -1,0 +1,6 @@
+{
+  "name": "Rei da Pipa 3D",
+  "description": "Simulador brasileiro de empinar pipas em 3D — explore o bairro, campinho e morro em primeira pessoa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
